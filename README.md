@@ -1,4 +1,4 @@
-Repository with GenAI apps targetting single are aggregated features of modern GenAI such as:
+Repository with GenAI apps targetting single or aggregated features of modern GenAI such as:
 
 - LLM: Anthropic & AWS Bedrock 
 
