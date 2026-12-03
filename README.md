@@ -31,13 +31,12 @@ Repository with GenAI apps targetting single or aggregated features of modern Ge
 ***USE CASES***
 
 **rag01_hybridsearch_withAnthropic_hitlQuestionLoop_langFuse**
-
 <figure>
   <img src="./data/results/observability/LangFuse_Traces02_rag01.png" alt="LangFuse view of the use case during runtime">
-  <figcaption>LangFuse view of the use case rag01 during runtime</figcaption>
+  <figcaption>Figure 1: LangFuse view of the use case rag01 during runtime</figcaption>
 </figure>
-
-
+<br/>
+<br/>
 In this scenario a user asks for the adverse effects of medicament Amlodipin. An LLM answers based on data in the Qdrant vector database. The user can continue to ask further questions.
 
 Technically, an LLM decides what is to be done to answer the prompt question 
@@ -107,9 +106,10 @@ quit
 
 <figure>
   <img src="./data/results/streaming/FastAPI_React_Usecase.png" alt="A user can chat with an LLM">
-  <figcaption>React frontend with streaming response display</figcaption>
+  <figcaption>Figure 2 : React frontend with streaming response display</figcaption>
 </figure>
-
+<br/>
+<br/>
 Start ( LangFuse, start MLflow,) start the mcp server:
 
 see above
